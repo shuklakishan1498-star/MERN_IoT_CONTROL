@@ -1,0 +1,92 @@
+body {
+  margin: 0;
+  background: #111;
+  font-family: Arial, Helvetica, sans-serif;
+  color: white;
+}
+
+.dashboard {
+  padding: 30px;
+}
+
+.title {
+  text-align: center;
+  margin-bottom: 40px;
+  color: #00ffcc;
+  letter-spacing: 2px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+}
+
+.card {
+  background: #1c1c1c;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 0 15px rgba(0, 255, 204, 0.2);
+}
+
+.card h2 {
+  margin-top: 0;
+  color: #00ffcc;
+}
+
+.control-group {
+  margin-bottom: 20px;
+}
+
+input {
+  padding: 10px;
+  width: 100%;
+  margin-bottom: 10px;
+  border-radius: 5px;
+  border: none;
+  outline: none;
+}
+
+button {
+  padding: 12px 20px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-right: 10px;
+  font-weight: bold;
+  transition: 0.3s ease;
+}
+
+button:hover {
+  opacity: 0.8;
+}
+
+.primary {
+  background: #007bff;
+  color: white;
+}
+
+.green {
+  background: #28a745;
+  color: white;
+}
+
+.red {
+  background: #dc3545;
+  color: white;
+}
+
+.start-btn {
+  width: 100%;
+  padding: 15px;
+  background: #ff9800;
+  font-size: 16px;
+  margin-bottom: 20px;
+}
+
+.status-panel {
+  background: black;
+  padding: 20px;
+  border-radius: 6px;
+  border: 1px solid #00ffcc;
+}
